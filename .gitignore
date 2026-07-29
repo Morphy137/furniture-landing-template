@@ -1,0 +1,15 @@
+# Dependencies and build output
+/node_modules
+/.next
+/out
+/build
+/playwright-report
+/test-results
+
+# Environment and local tooling
+.env*
+!.env.example
+*.log
+*.tsbuildinfo
+.DS_Store
+.vercel
